@@ -1,5 +1,9 @@
 # 🌄 Gradient Descent Optimization from Scratch
 
+**[Run the interactive demo ↗](https://myriamlmiii.github.io/myriamlmiii/#optimizer)** · [Experiment index](https://github.com/myriamlmiii/myriamlmiii/blob/main/PROJECTS.md)
+
+Can two optimizers starting together end up in different valleys? Both solvers start at (10, 8) on the radial sine surface in question 5. The plot samples their objective values at equal intervals. Adam uses bias-corrected moments.
+
 [![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![NumPy](https://img.shields.io/badge/NumPy-gray?logo=numpy)](https://numpy.org/)
 [![Matplotlib](https://img.shields.io/badge/Matplotlib-darkblue?logo=plotly)](https://matplotlib.org/)
